@@ -656,6 +656,31 @@ importers:
         specifier: 4.1.6
         version: 4.1.6(@opentelemetry/api@1.9.1)(@types/node@24.12.2)(jsdom@29.1.1)(vite@7.3.3(@types/node@24.12.2)(jiti@2.6.1)(lightningcss@1.32.0)(tsx@4.22.3)(yaml@2.9.0))
 
+  packages/launcher:
+    dependencies:
+      '@open-design/contracts':
+        specifier: workspace:*
+        version: link:../contracts
+      '@open-design/launcher-proto':
+        specifier: workspace:*
+        version: link:../launcher-proto
+    devDependencies:
+      '@types/node':
+        specifier: 24.12.2
+        version: 24.12.2
+      esbuild:
+        specifier: 0.28.0
+        version: 0.28.0
+      tsx:
+        specifier: 4.22.3
+        version: 4.22.3
+      typescript:
+        specifier: 6.0.3
+        version: 6.0.3
+      vitest:
+        specifier: 4.1.6
+        version: 4.1.6(@opentelemetry/api@1.9.1)(@types/node@24.12.2)(jsdom@29.1.1)(vite@7.3.3(@types/node@24.12.2)(jiti@2.6.1)(lightningcss@1.32.0)(tsx@4.22.3)(yaml@2.9.0))
+
   packages/launcher-proto:
     dependencies:
       '@open-design/release':
@@ -881,8 +906,8 @@ importers:
         version: 4.22.3
     optionalDependencies:
       '@powerformer/vela-cli':
-        specifier: 0.1.8
-        version: 0.1.8
+        specifier: 0.1.11
+        version: 0.1.11
 
   tools/pack:
     dependencies:
@@ -895,6 +920,9 @@ importers:
       '@open-design/contracts':
         specifier: workspace:*
         version: link:../../packages/contracts
+      '@open-design/launcher':
+        specifier: workspace:*
+        version: link:../../packages/launcher
       '@open-design/launcher-proto':
         specifier: workspace:*
         version: link:../../packages/launcher-proto
@@ -937,8 +965,8 @@ importers:
         version: 4.1.6(@opentelemetry/api@1.9.1)(@types/node@24.12.2)(jsdom@29.1.1)(vite@7.3.3(@types/node@24.12.2)(jiti@2.6.1)(lightningcss@1.32.0)(tsx@4.22.3)(yaml@2.9.0))
     optionalDependencies:
       '@powerformer/vela-cli':
-        specifier: 0.1.8
-        version: 0.1.8
+        specifier: 0.1.11
+        version: 0.1.11
 
   tools/release:
     dependencies:
@@ -2636,33 +2664,33 @@ packages:
   '@posthog/types@1.374.2':
     resolution: {integrity: sha512-ZghQSFMi+HFJNPvPjBoyY/jWQ+q6mSQVtWQxOHMSbBidUZjsyYbxYxBFbHy2qWLNe4mEpX+Wqir2Q4I/4AVvJQ==}
 
-  '@powerformer/vela-cli-darwin-arm64@0.1.8':
-    resolution: {integrity: sha512-g3aUzSD53L006CoVYcsa4Gzpqo5KhpEIrYICoGCgvJGKkeKUkSir318WaZkD3qamxxQoz2ymIro++sAv7ZRZ1g==}
+  '@powerformer/vela-cli-darwin-arm64@0.1.11':
+    resolution: {integrity: sha512-F8bJST74s5Fv7Mxa9j6H2ExQ7Y7VZOhEv7TOMpFXC6vxOiHW/oR3e9UCfk85B63FLAPA8DHp38oxqudLnCCppg==}
     cpu: [arm64]
     os: [darwin]
 
-  '@powerformer/vela-cli-darwin-x64@0.1.8':
-    resolution: {integrity: sha512-RpJ9WO9+SgAoIySfOzlcZSCR+iikMmFmKEbOIO/ONCgF2uO/AesSkz6FOUmti+Szgm9S9cDRSXwnEm5SFYg8qQ==}
+  '@powerformer/vela-cli-darwin-x64@0.1.11':
+    resolution: {integrity: sha512-eymB1HvR71w8J+yR+/S1BOwx5eEmrw2+wmk0VkgmPi8fQev4C9+viyl+XECdY/JJsJXaOWu92NcB22QDKjA+9A==}
     cpu: [x64]
     os: [darwin]
 
-  '@powerformer/vela-cli-linux-arm64@0.1.8':
-    resolution: {integrity: sha512-b1cG5lxA8aDARTceWotYLGGVOfwiL5RW4B0/JMCdNwYY/ZbWGOCtSqiTUwLel5pIR2+c538VfaYh822DPuwuNA==}
+  '@powerformer/vela-cli-linux-arm64@0.1.11':
+    resolution: {integrity: sha512-TW6Pmz5AoeK77ZAdVIgWDx3LuBHFU+iMMinYChJryZlwDEgj4Y4A0aewkvYQJ/N5yuFNZTk+VCAbTBgGuZzmVA==}
     cpu: [arm64]
     os: [linux]
 
-  '@powerformer/vela-cli-linux-x64@0.1.8':
-    resolution: {integrity: sha512-Epyp40tWpxFgrwxfFvRhSJ8KxUsuD7wZQ24MmFyHjZjS+5oxdx4itsBhT19eoxQ+D5cV0MBJH/WLcIJEsgk/kQ==}
+  '@powerformer/vela-cli-linux-x64@0.1.11':
+    resolution: {integrity: sha512-AaSBXtwMaxskokOh6s6y9kveZFd0V0CqVpxXA1cSyw4WIicjcZEUkKP+75p9yeKUWSeKQe3FhOPmdmtwXxllpA==}
     cpu: [x64]
     os: [linux]
 
-  '@powerformer/vela-cli-win32-x64@0.1.8':
-    resolution: {integrity: sha512-aP+2xe3xaFWZO0Gl0cCoPgiyjtO+7ozduLEuPzHASAMLpM9S0iDgnWKDgCA95udhyxW7h4uY26Gh+THNtds3Pg==}
+  '@powerformer/vela-cli-win32-x64@0.1.11':
+    resolution: {integrity: sha512-+REr/GP0biJaHL8YcZv075BHva9gWlTX15DlEEbgcTvwKXiw8jpNzcAYSeW5/HdF5U7prgpLOvRms4egL2Vaaw==}
     cpu: [x64]
     os: [win32]
 
-  '@powerformer/vela-cli@0.1.8':
-    resolution: {integrity: sha512-2iVHAl0CVXqwYMPEcsjWtkbg0xnjDgpXjD0lRGMuF8pnn8BdRzPr56rq1XUfj0VSng8xCuTK6gjnZqSnIcHRpg==}
+  '@powerformer/vela-cli@0.1.11':
+    resolution: {integrity: sha512-BgGNZ3gLjYz4tUdUKA98levum5oWiLJb2ki4RoKPGSIEJVvCQcp1f9jEt6C7BU3C97tgquCkhGdMv5emgkIqhw==}
     hasBin: true
 
   '@preact/signals-core@1.14.2':
@@ -8476,28 +8504,28 @@ snapshots:
 
   '@posthog/types@1.374.2': {}
 
-  '@powerformer/vela-cli-darwin-arm64@0.1.8':
+  '@powerformer/vela-cli-darwin-arm64@0.1.11':
     optional: true
 
-  '@powerformer/vela-cli-darwin-x64@0.1.8':
+  '@powerformer/vela-cli-darwin-x64@0.1.11':
     optional: true
 
-  '@powerformer/vela-cli-linux-arm64@0.1.8':
+  '@powerformer/vela-cli-linux-arm64@0.1.11':
     optional: true
 
-  '@powerformer/vela-cli-linux-x64@0.1.8':
+  '@powerformer/vela-cli-linux-x64@0.1.11':
     optional: true
 
-  '@powerformer/vela-cli-win32-x64@0.1.8':
+  '@powerformer/vela-cli-win32-x64@0.1.11':
     optional: true
 
-  '@powerformer/vela-cli@0.1.8':
+  '@powerformer/vela-cli@0.1.11':
     optionalDependencies:
-      '@powerformer/vela-cli-darwin-arm64': 0.1.8
-      '@powerformer/vela-cli-darwin-x64': 0.1.8
-      '@powerformer/vela-cli-linux-arm64': 0.1.8
-      '@powerformer/vela-cli-linux-x64': 0.1.8
-      '@powerformer/vela-cli-win32-x64': 0.1.8
+      '@powerformer/vela-cli-darwin-arm64': 0.1.11
+      '@powerformer/vela-cli-darwin-x64': 0.1.11
+      '@powerformer/vela-cli-linux-arm64': 0.1.11
+      '@powerformer/vela-cli-linux-x64': 0.1.11
+      '@powerformer/vela-cli-win32-x64': 0.1.11
     optional: true
 
   '@preact/signals-core@1.14.2': {}
